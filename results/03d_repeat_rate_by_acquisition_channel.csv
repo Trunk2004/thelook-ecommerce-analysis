@@ -1,0 +1,6 @@
+traffic_source,customers,repeated_within_365d,repeat_rate_365d
+Search,29829,4837,0.1622
+Organic,6409,1048,0.1635
+Facebook,2517,450,0.1788
+Email,2134,333,0.156
+Display,1691,261,0.1543

@@ -1,3 +1,15 @@
+-- CREATE OR REPLACE VIEW `project-a5a6d529-4ad0-45f3-83a.ecommerce_analysis.order_summary` AS
+-- SELECT
+--   o.order_id,
+--   o.user_id,
+--   DATE(o.created_at) AS order_date,
+--   SUM(oi.sale_price) AS revenue,
+--   COUNT(*) AS items
+-- FROM `project-a5a6d529-4ad0-45f3-83a.ecommerce_analysis.orders` AS o
+-- JOIN `project-a5a6d529-4ad0-45f3-83a.ecommerce_analysis.order_items` AS oi
+--   ON oi.order_id = o.order_id
+-- WHERE oi.status NOT IN ('Cancelled', 'Returned')
+-- GROUP BY o.order_id, o.user_id, DATE(o.created_at);
 -- SELECT COUNT(*) AS orders_with_multiple_item_dates
 -- FROM (
 --   SELECT order_id
